@@ -1,4 +1,3 @@
-# perchPy
 ## Introduction
 perchPy is a fully functional Python implementation of the Perch base classes.
 
