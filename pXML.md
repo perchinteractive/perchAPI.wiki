@@ -7,6 +7,7 @@ and the list of their fields and methods
 Image
 
   //Fields
+
   name - give it a name
   file - specify the path
   position - Point(x,y,z)
@@ -22,12 +23,14 @@ Image
   strokeEnabled - boolean
  
   //methods
+
   show()
   hide()
 
 Slideshow
 
   //Fields
+
   name - give it a name
   folder - specify the path for the folder with images
   position - Point(x,y,z)
@@ -40,12 +43,16 @@ Slideshow
   rate - int // speed for changing slide
  
   //methods
+
   show()
   hide()
 
 FFMpeg_Player
 
 //Fields
+
   name - give it a name
   file - specify the path
-  
+  loop - boolean
+  autoplay - boolean
+  alpha - Point(x,y,z)
