@@ -25,12 +25,12 @@ modul member functions
 object fields and funtions
 	Perch.Object
 		//fields
-		scale //Perch.Point(sx,sy,sz)
-        position //Perch.Point(sx,sy,sz)
-        rotation //float rotation
-        name //str name
-        alpha //float alpha
-        visible //bool visible
+		scale
+        position
+        rotation
+        name
+        alpha
+        visible
 		//methods
 		update()
 		draw()
