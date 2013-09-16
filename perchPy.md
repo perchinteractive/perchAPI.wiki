@@ -5,8 +5,7 @@ perchPy is a fully functional Python implementation of the Perch base classes.
 
 ## Reference
 
-                                                                    
-                                             
+```python                                
 Perch Python API
 
 modul 
@@ -102,3 +101,4 @@ object fields and funtions
 	Perch.Objectsensor
 		setup(x,y,w,h)
 		messageHandler(msg msg_dict);
+```
