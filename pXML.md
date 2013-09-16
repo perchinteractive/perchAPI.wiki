@@ -4,44 +4,44 @@ These are the Perch Objects available:
 
 and the list of their fields and methods
 
-Image
+* Image
 
-  //Fields
+  # //Fields
 
-  name - give it a name
+#   name - give it a name
 
-  file - specify the path
+#   file - specify the path
 
-  position - Point(x,y,z)
+#   position - Point(x,y,z)
 
-  scale - Point(x,y,z)
+#   scale - Point(x,y,z)
 
-  dimension - Point(x,y,z)
+#   dimension - Point(x,y,z)
 
-  rotation - int
+#   rotation - int
 
-  alpha - Point(x,y,z)
+#   alpha - Point(x,y,z)
 
-  strokeWidth - int
+#   strokeWidth - int
 
-  fill_color - Point (r,g,b) 
+#   fill_color - Point (r,g,b) 
 
-  stroke_color - Point (r,g,b) 
+#   stroke_color - Point (r,g,b) 
 
-  stroke_width - int
+#   stroke_width - int
 
-  fillEnabled - boolean
+#   fillEnabled - boolean
 
-  strokeEnabled - boolean
- 
-  //methods
+#   strokeEnabled - boolean
+#  
+#   //methods
 
-  show()
+#   show()
 
-  hide()
+#   hide()
 
 
-Slideshow
+* Slideshow
 
   //Fields
 
@@ -73,7 +73,7 @@ Slideshow
   hide()
 
 
-FFMpeg_Player
+* FFMpeg_Player
 
 //Fields
 
