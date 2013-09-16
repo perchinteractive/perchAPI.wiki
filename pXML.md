@@ -75,7 +75,7 @@ and the list of their fields and methods
 
 * FFMpeg_Player
 
-//Fields
+  //Fields
 
   name - give it a name
 
@@ -86,3 +86,34 @@ and the list of their fields and methods
   autoplay - boolean
 
   alpha - Point(x,y,z)
+
+
+  //methods
+
+  show()
+
+  hide()
+
+
+* soundObject
+
+//Fields
+
+  name - give it a name
+
+  file - specify the path
+
+  loop - boolean
+
+  multiplay - boolean
+
+  //methods
+
+  show()
+
+  hide()
+
+ 
+
+
+  
