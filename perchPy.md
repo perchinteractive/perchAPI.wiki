@@ -26,11 +26,11 @@ object fields and funtions
 	Perch.Object
 		//fields
 		scale
-        position
-        rotation
-        name
-        alpha
-        visible
+                position
+                rotation
+                name
+                alpha
+                visible
 		//methods
 		update()
 		draw()
