@@ -5,6 +5,7 @@ These are the Perch Objects available:
 and the list of their fields and methods
 
 Image
+
   //Fields
   name - give it a name
   file - specify the path
@@ -25,6 +26,7 @@ Image
   hide()
 
 Slideshow
+
   //Fields
   name - give it a name
   folder - specify the path for the folder with images
@@ -42,6 +44,7 @@ Slideshow
   hide()
 
 FFMpeg_Player
+
 //Fields
   name - give it a name
   file - specify the path
