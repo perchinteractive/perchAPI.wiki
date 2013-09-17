@@ -64,41 +64,49 @@ or expanded:
 ```
 
 A simple perchObject
-//Fields
+```xml
+<perchObject>
+  <name>myObj</name>
+  <content>
+     <image name="one" file="myImg1.png" />
+     <image name="two" file="myImg2.png" />
+     <soundObject loop="0">
+        <file>mySound.wav</file>
+     </soundObject>
+     <sensingArea>rect(0,0,200,200)</sensingArea>
+  </content>
+  <event type="onInit">
+     <show>one</show>
+     <hide>two</hide>
+  </event>
+  <event type="onPresent">
+    <hide>one</hide>
+    <show>two</show>
+  </event>
+  <event type="onNotPresent">
+    <show>one</show>
+    <hide>two</hide>
+    <show>mySound</show>
+  </event>
+</perchObject>
+```
 
- name - give it a name
-
-  file - specify the path
-
-  position - Point(x,y,z)
-
-  scale - Point(x,y,z)
-
-  dimension - Point(x,y,z)
-
-  rotation - int
-
-  alpha - Point(x,y,z)
-
-  strokeWidth - int
-
-  fill_color - Point (r,g,b) 
-
-  stroke_color - Point (r,g,b) 
-
-  stroke_width - int
-
-  fillEnabled - boolean
-
-  strokeEnabled - boolean
+###Object properties
+*perchObject (all Object inherit these properties)
+name - give it a name
+file - specify the path (with ./resources as base URI)
+position - Point(x,y,z)
+scale - Point(x,y,z)
+dimension - Point(x,y,z)
+rotation - int
+alpha - Point(x,y,z)
+strokeWidth - int
+fill_color - Point (r,g,b) 
+stroke_color - Point (r,g,b) 
+stroke_width - int
+fillEnabled - boolean
+strokeEnabled - boolean
  
-  //methods
-
-  show()
-
-  hide()
-
-
 * Slideshow
 
   //Fields
