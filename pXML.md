@@ -115,7 +115,10 @@ A simple perchObject
 **slideshow**
 ```xml
 <folder type="images">PATH/TO/FOLDER</folder>
-<rate>int</rate> -- speed of slide switching in seconds
+<repeat>regular/none/pingpong</repeat>
+<numRepeat>int</numRepeat>
+<rate>float</rate> -- speed of slide switching in seconds
+<delay>float</delay>
 <tweenIn scale="Point(1,1,1)" duration="2" repeat="none" function="sinusInFunc" /> //define transition behavior
 <tweenOut scale="Point(.01,1,1)" duration="1" repeat="none" function="sinusInFunc" /> //define transition behavior
 ```
@@ -124,41 +127,19 @@ A simple perchObject
 <file>URI/TO/VIDEO.mov</file>
 <loop>0/1</loop>
 <autoplay>0/1</autoplay>
-
 ```
 **soundObject**
 ```xml
 <file>URI/TO/SOUND.mp3</file>
 <loop>0/1</loop>
 <multiplay>0/1</multiplay>
-
 ```
-  //methods
+**pngPlayer**
+```xml
+<folder type="images">URI/TO/IMAGES</file>
+<loop>0/1</loop>
+<rate>int</rate>
+```
 
-  show()
 
-  hide()
-
-
-* soundObject
-
-  //Fields
-
-  name - give it a name
-
-  file - specify the path
-
-  loop - boolean
-
-  multiplay - boolean
-
-  //methods
-
-  show()
-
-  hide()
-
- 
-* pngPlayer
- ```
   
