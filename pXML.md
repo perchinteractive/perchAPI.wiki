@@ -93,18 +93,31 @@ A simple perchObject
 
 ###Object properties
 perchObject (all Object inherit these properties)
+
 _name_ - give it a name
+
 _file_ - specify the path (with ./resources as base URI)
+
 _position_ - Point(x,y,z)
+
 _scale_ - Point(x,y,z)
+
 _dimension_ - Point(x,y,z)
+
 _rotation_ - int
+
 _alpha_ - Point(x,y,z)
+
 _strokeWidth_ - int
+
 _fill_color_ - Point (r,g,b) 
+
 _stroke_color_ - Point (r,g,b) 
+
 _stroke_width_ - int
+
 _fillEnabled_ - boolean
+
 _strokeEnabled_ - boolean
  
 * Slideshow
