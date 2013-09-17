@@ -1,5 +1,5 @@
-# Background image
-`<?xml version="1.0"?>
+## Background image
+`
 <root>
     
     <image name="background">
