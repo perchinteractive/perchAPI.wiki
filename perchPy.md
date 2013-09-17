@@ -1,8 +1,6 @@
 ## Introduction
 perchPy is a pythonic implementation of the Perch base classes.
 
-## Getting Started
-
 ## Reference
 
 ```python                                
