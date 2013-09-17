@@ -22,7 +22,7 @@ Navigate to the resources folder your perch application is located in and open t
 <sensingArea>
 <handSensor>
 ```
-##Timer
+###Timer
 ```xml
 <timer>
 ```
