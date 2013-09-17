@@ -1,9 +1,43 @@
-These are the Perch Objects available:
+##Base Class
+<perchObject>
 
-* Image, Slideshow, FFMpeg_Player, SoundObject, pngPlayer, TextBox
+##Media Classes
+<image>
+<slideshow>
+<soundObject>
+<pngPlayer>
+<video>
+<rectangle>
 
-and the list of their fields and methods
+##Sensor Classes
+<sensingArea>
+<handSensor>
 
+<timer>
+
+##Action Methods
+<show>
+<hide>
+<tell_message>
+<broadcast_message>
+<bubble_message>
+<python>
+
+##Events
+<event type="onInit">
+
+<!-- triggered by <sensingArea> -->
+<event type="onPresent">
+<event type="onNotPresent">
+
+<!-- triggered by <handSensor> -->
+<event type="onTouch">
+<event type="onHover">
+
+<!-- message events either triggere by one of three message actions or by a timer -->
+<event type="onMessage" message="msg" name="obj_sender">
+
+##Object in use
 * Image
 
  //Fields
