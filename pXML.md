@@ -92,58 +92,29 @@ A simple perchObject
 ```
 
 ###Object properties
-perchObject (all Object inherit these properties)
-
-_name_ - give it a name
-
-_file_ - specify the path (with ./resources as base URI)
-
-_position_ - Point(x,y,z)
-
-_scale_ - Point(x,y,z)
-
-_dimension_ - Point(x,y,z)
-
-_rotation_ - int
-
-_alpha_ - Point(x,y,z)
-
-_strokeWidth_ - int
-
-_fill_color_ - Point (r,g,b) 
-
-_stroke_color_ - Point (r,g,b) 
-
-_stroke_width_ - int
-
-_fillEnabled_ - boolean
-
-_strokeEnabled_ - boolean
- 
-* Slideshow
-
-  //Fields
-
-  name - give it a name
-
-  folder - specify the path for the folder with images
-
-  position - Point(x,y,z)
-
-  scale - Point(x,y,z)
-
-  dimension - Point(x,y,z)
-
-  rotation - int
-
-  alpha - Point(x,y,z)
-
-  repeat - boolean // behavior once it arrives to the last slide
-
-  numRepeat - int 
-
-  rate - int // speed for changing slide
-
+**perchObject** (all Objects inherit these properties)
+```xml
+<name>name</name>
+<position>Point(x,y,z)</position>
+<scale>Point(x,y,z)</scale>
+<dimension>Point(w,h,0)</dimension>
+<rotation>0-360</rotation>
+<alpha>0.0-1.0</alpha>
+<fillEnabled>0/1</fillEnabled>
+<fill_color>rgb(r,g,b)</fill_color>
+<strokeEnabled>0/1</strokeEnabled>
+<stroke_color>rgb(r,g,b)</stroke_color>
+<strokeWidth>int</strokeWidth>
+<show alpha="1" duration="2" repeat="none" function="sinusInFunc" />
+<hide alpha="0" duration="2" repeat="none" function="sinusInFunc" />
+```
+**slideshow**
+```xml
+<folder type="images">PATH/TO/FOLDER</folder>
+<rate>int</rate> -- speed of slide switching in seconds
+<tweenIn scale="Point(1,1,1)" duration="2" repeat="none" function="sinusInFunc" /> //define transition behavior
+<tweenOut scale="Point(.01,1,1)" duration="1" repeat="none" function="sinusInFunc" /> //define transition behavior
+```
  
   //methods
 
