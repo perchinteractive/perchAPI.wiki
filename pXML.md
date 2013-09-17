@@ -126,7 +126,13 @@ A simple perchObject
 <autoplay>0/1</autoplay>
 
 ```
+**soundObject**
+```xml
+<file>URI/TO/SOUND.mp3</file>
+<loop>0/1</loop>
+<multiplay>0/1</multiplay>
 
+```
   //methods
 
   show()
