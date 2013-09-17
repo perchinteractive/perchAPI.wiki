@@ -1,40 +1,34 @@
 ### Background image
 ```xml
-<root>
-    
     <image name="background">
         <file>images/background.jpg</file>
         <position>Point(640,400,0)</position>
     </image>
-    
-</root>
 ```
 
 ### Background image and product that reveals an image
 
 #### template file: 
 ```xml
-<root>
-
     <class name="product_toggle">
 		<perchObject>
 			<name input="product_name">product_name</name>
 			<position input="productPos">Point(640,400,0)</position>
 			<content>
-                
+                                //spotlight image to highlight the product
 				<image name="spotlight">
 					<file>images/spotlight.png</file>
 				</image>
-                
+                                //pick up sign to guide the user in the interaction
 				<image name="pickmeup">
 					<file>images/pickmeup.png</file>
-					<position>Point(0,180,0)</position>
+					<position>Point(-100,180,0)</position>
                 </image>
-                
+                //image that will appear once the user removes the product
                 <image name="imageProduct">
 					<file>images/product.png</file>
                 </image>
-                
+                //sound triggered once the user removes the product
 				<soundObject name="pickupSound" loop="0" multiplay="1">
 					<file input="audio_file_name">sounds/pickupsound.aif</file>
 				</soundObject>
@@ -66,13 +60,9 @@
             
 		</perchObject>
 	</class>
-
-</root>	
 ```
 #### layout file:
 
-<root>
-    
     <image name="background">
         <file>images/background.png</file>
         <position>Point(640,400,0)</position>
@@ -83,9 +73,4 @@
         <position input="product_position">Point(640,400,0)</position>
     </instance>
     
-</root>	
-
-
-
-
 
