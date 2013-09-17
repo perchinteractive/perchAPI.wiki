@@ -11,7 +11,7 @@
 
 ### Background image and product that reveals an image
 
-#### templates file: 
+#### template file: 
 
 <root>
 
@@ -68,7 +68,7 @@
 
 </root>	
 
-### layout file:
+#### layout file:
 
 <root>
     
