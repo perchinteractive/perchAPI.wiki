@@ -1,15 +1,18 @@
 ### Background image
 ```xml
+
     <image name="background">
         <file>images/background.jpg</file>
         <position>Point(640,400,0)</position>
     </image>
+
 ```
 
 ### Background image and product that reveals an image
 
 #### template file: 
 ```xml
+
     <class name="product_toggle">
 		<perchObject>
 			<name input="product_name">product_name</name>
@@ -54,9 +57,12 @@
 			</event>
 		</perchObject>
 	</class>
+
 ```
+
 #### layout file:
 ```xml
+
     <image name="background">
         <file>images/background.png</file>
         <position>Point(640,400,0)</position>
@@ -66,5 +72,6 @@
         <name input="product_name">product1</name>
         <position input="product_position">Point(640,400,0)</position>
     </instance>
+
  ```   
 
