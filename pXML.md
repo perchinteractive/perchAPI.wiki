@@ -1,8 +1,9 @@
 
-##Base Class
+```xml  
+###Base Class
 <perchObject>
 
-##Media Classes
+###Media Classes
 <image>
 <slideshow>
 <soundObject>
@@ -10,13 +11,13 @@
 <video>
 <rectangle>
 
-##Sensor Classes
+###Sensor Classes
 <sensingArea>
 <handSensor>
 
 <timer>
 
-##Action Methods
+###Action Methods
 <show>
 <hide>
 <tell_message>
@@ -24,7 +25,7 @@
 <bubble_message>
 <python>
 
-##Events
+###Events
 <event type="onInit">
 
 <!-- triggered by <sensingArea> -->
@@ -38,7 +39,7 @@
 <!-- message events either triggere by one of three message actions or by a timer -->
 <event type="onMessage" message="msg" name="obj_sender">
 
-##Object in use
+###Object in use
 * Image
 
  //Fields
@@ -150,7 +151,5 @@
 
  
 * pngPlayer
-
-  
-
+ ```
   
