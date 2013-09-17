@@ -108,6 +108,10 @@ A simple perchObject
 <show alpha="1" duration="2" repeat="none" function="sinusInFunc" />
 <hide alpha="0" duration="2" repeat="none" function="sinusInFunc" />
 ```
+**image**
+```xml
+<file>PATH/TO/IMAGE.png</file>
+```
 **slideshow**
 ```xml
 <folder type="images">PATH/TO/FOLDER</folder>
@@ -115,28 +119,13 @@ A simple perchObject
 <tweenIn scale="Point(1,1,1)" duration="2" repeat="none" function="sinusInFunc" /> //define transition behavior
 <tweenOut scale="Point(.01,1,1)" duration="1" repeat="none" function="sinusInFunc" /> //define transition behavior
 ```
- 
-  //methods
+**video**
+```xml
+<file>URI/TO/VIDEO.mov</file>
+<loop>0/1</loop>
+<autoplay>0/1</autoplay>
 
-  show()
-
-  hide()
-
-
-* FFMpeg_Player
-
-  //Fields
-
-  name - give it a name
-
-  file - specify the path
-
-  loop - boolean
-
-  autoplay - boolean
-
-  alpha - Point(x,y,z)
-
+```
 
   //methods
 
