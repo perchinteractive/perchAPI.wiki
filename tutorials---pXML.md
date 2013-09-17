@@ -8,13 +8,12 @@
     </image>
     
 </root>
-
+```
 
 ### Background image and product that reveals an image
 
 #### template file: 
 ```xml
-
 <root>
 
     <class name="product_toggle">
@@ -69,7 +68,7 @@
 	</class>
 
 </root>	
-
+```
 #### layout file:
 
 <root>
@@ -85,7 +84,6 @@
     </instance>
     
 </root>	
-
 
 
 
