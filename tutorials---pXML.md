@@ -11,9 +11,10 @@
 
 ### Background image and product that reveals an image
 
-### templates file: 
+#### templates file: 
 
 <root>
+
     <class name="product_toggle">
 		<perchObject>
 			<name input="product_name">product_name</name>
@@ -27,11 +28,11 @@
 				<image name="pickmeup">
 					<file>images/pickmeup.png</file>
 					<position>Point(0,180,0)</position>
-                                </image>
+                </image>
                 
-                                <image name="imageProduct">
+                <image name="imageProduct">
 					<file>images/product.png</file>
-                                </image>
+                </image>
                 
 				<soundObject name="pickupSound" loop="0" multiplay="1">
 					<file input="audio_file_name">sounds/pickupsound.aif</file>
@@ -43,27 +44,28 @@
             
 			<event type="onInit">
 				<show>spotlight</show>
-                                <show> pickmeup</show>
-                                <hide>pickUpSound</hide>
-                                <hide>imageProduct</hide>
-                        </event>
+                <show> pickmeup</show>
+                <hide>pickUpSound</hide>
+                <hide>imageProduct</hide>
+            </event>
             
 			<event type="onPresent">
 				<show>spotlight</show>
-                                <show> pickmeup</show>
-                                <hide>pickUpSound</hide>
-                                <hide>imageProduct</hide>
-                        </event>
+                <show> pickmeup</show>
+                <hide>pickUpSound</hide>
+                <hide>imageProduct</hide>
+            </event>
             
 			<event type="onNotPresent">
 				<hide>spotlight</hide>
-                                <hide> pickmeup</hide>
-                                <show>pickUpSound</show>
-                                <show>imageProduct</show>
+                <hide> pickmeup</hide>
+                <show>pickUpSound</show>
+                <show>imageProduct</show>
 			</event>
             
 		</perchObject>
 	</class>
+
 </root>	
 
 ### layout file:
