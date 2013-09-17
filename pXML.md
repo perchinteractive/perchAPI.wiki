@@ -38,6 +38,7 @@ Navigate to the resources folder your perch application is located in and open t
 ###Events
 ```xml
 <event type="onInit">
+<event type="onIdle">
 
 <!-- triggered by <sensingArea> -->
 <event type="onPresent">
@@ -47,7 +48,7 @@ Navigate to the resources folder your perch application is located in and open t
 <event type="onTouch">
 <event type="onHover">
 
-<!-- message events either triggere by one of three message actions or by a timer -->
+<!-- message events either triggered by one of three message actions or by a timer -->
 <event type="onMessage" message="msg" name="obj_sender">
 ```
 ###Object in use
