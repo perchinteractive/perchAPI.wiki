@@ -1,4 +1,5 @@
 ### Background image
+```xml
 <root>
     
     <image name="background">
@@ -12,6 +13,7 @@
 ### Background image and product that reveals an image
 
 #### template file: 
+```xml
 
 <root>
 
@@ -83,7 +85,6 @@
     </instance>
     
 </root>	
-
 
 
 
