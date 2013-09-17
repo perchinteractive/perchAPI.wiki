@@ -1,6 +1,5 @@
 ## Background image
-`
-<root>
+`<root>
     
     <image name="background">
         <file>images/background.jpg</file>
