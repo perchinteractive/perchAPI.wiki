@@ -1,5 +1,5 @@
 ##Introduction
-
+pXML is the main interface to create interactive perch objects (perchObjects). It supports rich media (i.e. images, videos, audiofiles, stop motions, image slideshow
 ##Quick Start
 Navigate to the resources folder your perch application is located in and open the *-layout.xml  
 
