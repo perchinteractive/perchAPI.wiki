@@ -9,7 +9,6 @@
 ### Background image and product that reveals an image
 
 #### template file: 
-```xml
     <class name="product_toggle">
 		<perchObject>
 			<name input="product_name">product_name</name>
@@ -55,7 +54,6 @@
 		</perchObject>
 	</class>
 
-```
 #### layout file:
 
     <image name="background">
