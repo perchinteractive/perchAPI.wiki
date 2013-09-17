@@ -18,10 +18,10 @@
 			<name input="product_name">product_name</name>
 			<position input="productPos">Point(640,400,0)</position>
 			<content>
-                //spotlight image to highlight the product
-				<image name="spotlight">
+                        //spotlight image to highlight the product
+			<image name="spotlight">
 					<file>images/spotlight.png</file>
-				</image>
+			</image>
                 //pick up sign to guide the user in the interaction
 				<image name="pickmeup">
 					<file>images/pickmeup.png</file>
