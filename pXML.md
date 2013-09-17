@@ -1,4 +1,7 @@
-  
+##Introduction
+
+##Quick Start
+Navigate to the resources folder your perch application is located in and open the *-layout.xml  
 ###Base Class
 ```xml
 <perchObject>
