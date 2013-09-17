@@ -16,7 +16,9 @@
 ```xml
 <sensingArea>
 <handSensor>
-
+```
+##Timer
+```xml
 <timer>
 ```
 ###Action Methods
@@ -44,9 +46,20 @@
 <event type="onMessage" message="msg" name="obj_sender">
 ```
 ###Object in use
-* Image
+A simple image:
+```xml
+inline:
+<image file="myImage.png" name="img" />
+or expanded:
+<image>
+  <name>img</name>
+  <file>myImage.png</file>
+  <position>Point(200,200,0)</position>
+</image>
+```
 
- //Fields
+A simple perchObject
+//Fields
 
  name - give it a name
 
