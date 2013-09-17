@@ -10,7 +10,7 @@
 
 #### template file: 
 ```xml
-      <class name="product_toggle">
+          <class name="product_toggle">
 		<perchObject>
 			<name input="product_name">product_name</name>
 			<position input="productPos">Point(640,400,0)</position>
