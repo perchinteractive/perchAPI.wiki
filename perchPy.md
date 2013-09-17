@@ -119,3 +119,51 @@ Image implementation.
 		setup(x,y,w,h)
 		messageHandler(msg msg_dict);
 ```
+Two main sensor classes in pyPerch. Both have a messageHandler that is called from the core application to notify the object of a sensing event, i.e.
+```python
+#Button Class implements Perch.Handsensor
+class Button(Perch.Handsensor):
+	def __init__(self, listener=0):
+		super(Button, self).__init__();
+		self.img = Perch.Image(); #img holder for button texture
+		self.sound = Perch.Sound(); #click sound
+		self.state = 0;
+		self.URI_d = '';
+		self.URI_s = '';
+		self.listener = listener;
+		self.listenerList = list();
+	
+	#define Image URIs to be swapped for button clicks
+	def loadTextures(self, URI_d, URI_s):
+		self.URI_d = URI_d;
+		self.URI_s = URI_s;
+		#self.img.load(self.URI_d);
+	
+	def messageHandler(self, msg, d):
+		print 'got override';
+		if self.listener != 0:
+			self.listener.notify(msg, d , self);
+		print [entry for entry in d];
+			
+	def setup(self, x,y,w,h):
+		super(Button , self).setup(x,y,w,h); #setup Button using Perch.Handsensor setup(int x, int y, int w ,int h) method
+		self.img.load(self.URI_d); #load image
+		self.addChild(self.img); #add Image to the Button (poCode style)
+		self.img.position = Perch.Point(x,y,0);
+		#self.sound.load("assets/button/btn.wav");
+		self.addChild(self.sound);
+	
+	def updateImage(self, URI):
+		Perch.updateImage(self.img , URI);
+
+	#click method to swap textures and play click sound
+	def click(self , state):
+		self.state = state;
+		if self.state == 1:
+			self.updateImage(self.URI_s);
+			#	print 'playing sound';
+			#   self.sound.show();
+			#   print 'played sound';
+		else:
+			self.updateImage(self.URI_d);
+```
