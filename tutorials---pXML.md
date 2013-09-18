@@ -8,7 +8,7 @@
 
 ```
 
-### Background image and product that reveals an image
+### Background image and one product that reveals an image
 
 #### template file: 
 ```xml
@@ -75,7 +75,7 @@
 ```
 
 
-### Background image and product that reveals a slideshow of images with a smooth transition
+### Background image and one product that reveals a slideshow 
 
 #### template file: 
 ```xml
@@ -96,6 +96,7 @@
           <repeat>regular</repeat>
           <rate>1</rate>
           <delay>0</delay>
+          <!--This will create smooth transitions between slides-->
           <tweenIn alpha="1" duration="1" repeat="none" function="sinusInFunc" />
           <tweenOut alpha="0" duration="1" repeat="none" function="sinusInFunc" />
         </slideshow>
@@ -141,7 +142,7 @@
 
 ```
 
-### Background image and product that reveals a switch with three buttons to navigate among: video, slideshow and info of the product
+### Background image and one product that reveals a switch with content: photos, info and video 
 
 #### template file: 
 ```xml
@@ -333,10 +334,13 @@
     </instance>
 <!-- uncomment to add instances 
     <instance class = "product_toggle">
-        <name input="product_name">product1</name>
-        <position input="product_position">Point(640,400,0)</position>
+        <name input="product_name">product2</name>
+        <position input="product_position">Point(340,400,0)</position>
+    </instance>
+    <instance class = "product_toggle">
+        <name input="product_name">product3</name>
+        <position input="product_position">Point(940,400,0)</position>
     </instance>
 -->
 ```
-
 
