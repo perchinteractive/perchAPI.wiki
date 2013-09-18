@@ -29,33 +29,33 @@
         </image>
         <!--image that will appear once the user removes the product-->
         <image name="imageProduct">
-	<file>images/product.png</file>
+	  <file>images/product.png</file>
         </image>
         <!--sound triggered once the user removes the product-->
 	<soundObject name="pickupSound" loop="0" multiplay="1">
-	<file input="audio_file_name">sounds/pickupsound.aif</file>
+	  <file input="audio_file_name">sounds/pickupsound.aif</file>
 	</soundObject>
 	<sensingArea input="objectSenseRect">rect(0,0,120,120)</sensingArea>
 	<event type="onInit">
-	<show>spotlight</show>
-        <show> pickmeup</show>
-        <hide>pickUpSound</hide>
-        <hide>imageProduct</hide>
+	  <show>spotlight</show>
+          <show> pickmeup</show>
+          <hide>pickUpSound</hide>
+          <hide>imageProduct</hide>
         </event>
 	<event type="onPresent">
-	<show>spotlight</show>
-        <show> pickmeup</show>
-        <hide>pickUpSound</hide>
-        <hide>imageProduct</hide>
+	  <show>spotlight</show>
+          <show> pickmeup</show>
+          <hide>pickUpSound</hide>
+          <hide>imageProduct</hide>
         </event>
         <event type="onNotPresent">
-	<hide>spotlight</hide>
-        <hide> pickmeup</hide>
-        <show>pickUpSound</show>
-        <show>imageProduct</show>
+	  <hide>spotlight</hide>
+          <hide> pickmeup</hide>
+          <show>pickUpSound</show>
+          <show>imageProduct</show>
 	</event>
-	</perchObject>
-	</class>
+</perchObject>
+</class>
 
 ```
 
