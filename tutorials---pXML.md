@@ -333,7 +333,12 @@
         <name input="product_name">product1</name>
         <position input="product_position">Point(640,400,0)</position>
     </instance>
-
+<!-- uncomment to add instances 
+    <instance class = "product_toggle">
+        <name input="product_name">product1</name>
+        <position input="product_position">Point(640,400,0)</position>
+    </instance>
+-->
 ```
 
 
