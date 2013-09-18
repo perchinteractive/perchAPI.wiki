@@ -73,7 +73,8 @@
         <position input="product_position">Point(640,400,0)</position>
     </instance>
 
- ```   
+```
+
 
 ### Background image and product that reveals a slideshow of images with a smooth transition
 
