@@ -98,7 +98,7 @@
                     <rate>1</rate>
                     <delay>0</delay>
                     <tweenIn alpha="1" duration="1" repeat="none" function="sinusInFunc" />
-                    <tweenOut alpha="0" duration="1" repeat="none" function="sinusInFunc" /-->
+                    <tweenOut alpha="0" duration="1" repeat="none" function="sinusInFunc" />
                 </slideshow>
 				<soundObject name="pickUpSound" loop="0" multiplay="1">
 					<file input="audio_file_name">sounds/pickupsound.aif</file>
