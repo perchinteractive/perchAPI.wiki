@@ -11,16 +11,16 @@ Navigate to the resources folder your perch application is located in and open t
 ###Media Classes
 ```xml
 <image>
-<slideshow>
+<perchMetaObject>
 <soundObject>
-<pngPlayer>
 <video>
-<rectangle>
+<videoItem>
+<particles>
 ```
 ###Sensor Classes
 ```xml
-<sensingArea>
-<handSensor>
+<volumeTrackingArea>
+<handTrackingArea>
 ```
 ###Timer
 ```xml
@@ -33,20 +33,20 @@ Navigate to the resources folder your perch application is located in and open t
 <tell_message>
 <broadcast_message>
 <bubble_message>
-<python>
 ```
 ###Events
 ```xml
 <event type="onInit">
 <event type="onIdle">
 
-<!-- triggered by <sensingArea> -->
+<!-- triggered by <volumeTrackingArea> -->
 <event type="onPresent">
 <event type="onNotPresent">
 
-<!-- triggered by <handSensor> -->
-<event type="onTouch">
-<event type="onHover">
+<!-- triggered by <handTrackingArea> -->
+<event type="onTouchPress">
+<event type="onTouchEnter">
+<event type="onTouchLeave">
 
 <!-- message events either triggered by one of three message actions or by a timer -->
 <event type="onMessage" message="msg" name="obj_sender">
@@ -74,7 +74,7 @@ A simple perchObject
      <soundObject loop="0">
         <file>mySound.wav</file>
      </soundObject>
-     <sensingArea>rect(0,0,200,200)</sensingArea>
+     <volumeTrackingArea>rect(0,0,200,200)</volumeTrackingArea>
   </content>
   <event type="onInit">
      <show>one</show>
